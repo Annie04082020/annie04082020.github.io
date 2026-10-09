@@ -401,6 +401,16 @@ export const portfolioData = {
           ]
         },
         {
+          title: "CDL Test Automation Developer: International Business Machines (IBM) Corporation",
+          company: "IBM",
+          date: "July.2023 - Dec.2023",
+          bullets: [
+            "Experienced Cypress Test Automation Development, JavaScript.",
+            "Fix and write testing files.",
+            "Specify website problems from the automation tests."
+          ]
+        },
+        {
           title: "Summer Internship: AUO Corporation",
           company: "AUO",
           date: "July.2022 - Aug.2022",
@@ -409,16 +419,6 @@ export const portfolioData = {
             "Maintaining the AI detection system.",
             "Combine additional regulation tool to retrain model.",
             "Combine additional YOLOv5 detection for different usage and manufacture circumstances."
-          ]
-        },
-        {
-          title: "CDL Test Automation Developer: International Business Machines (IBM) Corporation",
-          company: "IBM",
-          date: "July.2023 - Dec.2023",
-          bullets: [
-            "Experienced Cypress Test Automation Development, JavaScript.",
-            "Fix and write testing files.",
-            "Specify website problems from the automation tests."
           ]
         },
         {
@@ -466,17 +466,6 @@ export const portfolioData = {
           ]
         },
         {
-          title: "Competitions",
-          group: "comp-athletic",
-          company: "",
-          date: "",
-          bullets: [
-            "2024 University IT Innovation & Entrepreneurship Competition: New Startup Track (Second Round)",
-            "22nd kW Design Award",
-            "2021 GiCS (Girls in CyberSecurity)"
-          ]
-        },
-        {
           title: "Athletic Events",
           group: "comp-athletic",
           company: "",
@@ -485,6 +474,17 @@ export const portfolioData = {
             "2026 National Intercollegiate Athletic Games: Taekwondo Poomsae",
             "2025 National Intercollegiate Athletic Games: Taekwondo Sparring",
             "2023 University Football Association (UFA): Men's Division ID"
+          ]
+        },
+        {
+          title: "Competitions",
+          group: "comp-athletic",
+          company: "",
+          date: "",
+          bullets: [
+            "2024 University IT Innovation & Entrepreneurship Competition: New Startup Track (Second Round)",
+            "22nd kW Design Award",
+            "2021 GiCS (Girls in CyberSecurity)"
           ]
         },
         {
@@ -742,6 +742,27 @@ export const portfolioData = {
           }
         },
         {
+          id: "yolo-v10",
+          tags: ["ai-ml"],
+          title: "基於 YOLO 模型的 SIXray 數據集違禁物識別性能分析：以 YOLOv10 為例",
+          date: "2025年12月 – 2026年3月 (畢業專題)",
+          links: [
+            { text: "📄 專案報告 PDF", url: "https://your-link-to-pdf.com/SIXrayYOLO_Report.pdf" }
+          ],
+          bullets: [
+            "處理 SIXray 數據集（100萬+ X光影像）極端不平衡問題；實作類別平衡分組與 Mosaic 數據增強。",
+            "在 RTX 3080 限制下訓練 YOLOv10 nano/small 模型；分析 mAP、延遲與 FLOPs 權衡。",
+            "解決較大模型的 VRAM 溢出問題；提出動態批次大小與學習率排程優化訓練。",
+            "與 YOLOv4_sr 比較，證明 YOLOv10 在邊緣運算安全監控系統中的高效性。"
+          ],
+          modal: {
+            processTitle: "實作過程",
+            process: "此專案涉及處理具有嚴重類別不平衡的大規模 X 光數據集。我們專注於在特定的硬體限制下，優化 YOLOv10 以部署於高風險的安全環境。實作了客製化的訓練迴圈、評估了資料增強參數，並計算了多個 YOLO 模型的速度與準確度權衡曲線。",
+            detailsTitle: "更多資訊",
+            details: "相關技能: Python, PyTorch, YOLOv10 (物件偵測), 數據工程, GPU 資源優化。實驗證明，YOLOv10 nano/small 版本非常適合部署於需要即時影像辨識的嵌入式安全篩檢設備。"
+          }
+        },
+        {
           id: "csl-car",
           tags: ["hardware", "control-systems", "firmware"],
           title: "CSL Ultrasonic Car (Discrete H-Bridge Control)",
@@ -763,24 +784,23 @@ export const portfolioData = {
           }
         },
         {
-          id: "yolo-v10",
-          tags: ["ai-ml"],
-          title: "基於 YOLO 模型的 SIXray 數據集違禁物識別性能分析：以 YOLOv10 為例",
-          date: "2025年12月 – 2026年3月 (畢業專題)",
+          id: "behind-brewing",
+          tags: ["hardware", "control-systems"],
+          title: "Behind Brewing: Coffee Maker Circuit Study",
+          date: "Sep.2024 - Jan.2025",
           links: [
-            { text: "📄 專案報告 PDF", url: "https://your-link-to-pdf.com/SIXrayYOLO_Report.pdf" }
+            { text: "📄 Poster", url: "https://drive.google.com/file/d/1SSEOqHq4tcBxyClBmXNReTBxNrtyTdih/view" },
+            { text: "📄 Report", url: "https://drive.google.com/file/d/1RqWXQ3pm93QrQahQ7eKvH8Fp-MuJWMHF/view" }
           ],
           bullets: [
-            "處理 SIXray 數據集（100萬+ X光影像）極端不平衡問題；實作類別平衡分組與 Mosaic 數據增強。",
-            "在 RTX 3080 限制下訓練 YOLOv10 nano/small 模型；分析 mAP、延遲與 FLOPs 權衡。",
-            "解決較大模型的 VRAM 溢出問題；提出動態批次大小與學習率排程優化訓練。",
-            "與 YOLOv4_sr 比較，證明 YOLOv10 在邊緣運算安全監控系統中的高效性。"
+            "分析與模擬咖啡機電路，探索電路參數如何影響加熱與溫控。",
+            "運用 SIMetrix 軟體進行模擬並最佳化沖泡咖啡的電路應用。"
           ],
           modal: {
-            processTitle: "實作過程",
-            process: "此專案涉及處理具有嚴重類別不平衡的大規模 X 光數據集。我們專注於在特定的硬體限制下，優化 YOLOv10 以部署於高風險的安全環境。實作了客製化的訓練迴圈、評估了資料增強參數，並計算了多個 YOLO 模型的速度與準確度權衡曲線。",
+            processTitle: "實作過程與細節",
+            process: "拆解並分析市售美式滴濾咖啡機的電路架構。使用電路模擬軟體 (SIMetrix SPICE) 建立熱回饋迴路模型，並重新計算熱敏電阻及加熱器阻值，以達成精準的 92-96°C 恆溫控制。",
             detailsTitle: "更多資訊",
-            details: "相關技能: Python, PyTorch, YOLOv10 (物件偵測), 數據工程, GPU 資源優化。實驗證明，YOLOv10 nano/small 版本非常適合部署於需要即時影像辨識的嵌入式安全篩檢設備。"
+            details: "優化後的電路設計成功減少了 15% 的初始溫度過衝，讓咖啡萃取過程的熱穩定性大幅提升。"
           }
         },
         {
@@ -827,23 +847,22 @@ export const portfolioData = {
           }
         },
         {
-          id: "behind-brewing",
-          tags: ["hardware", "control-systems"],
-          title: "Behind Brewing: Coffee Maker Circuit Study",
-          date: "Sep.2024 - Jan.2025",
+          id: "eco-game",
+          tags: ["game-dev"],
+          title: "Eco-Friendly Board Game 設計與團隊領導",
+          date: "Sep.2021 - Jun.2022",
           links: [
-            { text: "📄 Poster", url: "https://drive.google.com/file/d/1SSEOqHq4tcBxyClBmXNReTBxNrtyTdih/view" },
-            { text: "📄 Report", url: "https://drive.google.com/file/d/1RqWXQ3pm93QrQahQ7eKvH8Fp-MuJWMHF/view" }
+            { text: "Game Instruction", url: "https://hackmd.io/@Shomes/SJ1QirDKF" }
           ],
           bullets: [
-            "分析與模擬咖啡機電路，探索電路參數如何影響加熱與溫控。",
-            "運用 SIMetrix 軟體進行模擬並最佳化沖泡咖啡的電路應用。"
+            "領導並規劃團隊的開發時程與分工。",
+            "獨立設計所有遊戲卡牌與地圖插畫的視覺風格。"
           ],
           modal: {
             processTitle: "實作過程與細節",
-            process: "拆解並分析市售美式滴濾咖啡機的電路架構。使用電路模擬軟體 (SIMetrix SPICE) 建立熱回饋迴路模型，並重新計算熱敏電阻及加熱器阻值，以達成精準的 92-96°C 恆溫控制。",
+            process: "以碳足跡和資源回收為主題，擬定桌遊的遊玩規則與數值機制。使用向量圖形工具繪製地圖場景、功能卡牌插畫與排版設計。",
             detailsTitle: "更多資訊",
-            details: "優化後的電路設計成功減少了 15% 的初始溫度過衝，讓咖啡萃取過程的熱穩定性大幅提升。"
+            details: "帶領來自不同背景的成員（包含企劃與印刷協力），最終成功產出可實際遊玩運作的實體桌遊樣品。"
           }
         },
         {
@@ -883,25 +902,6 @@ export const portfolioData = {
             process: "在疫情警戒期間，與跨地組員進行全遠端協作。設計出一套能根據醫院庫存與病床量進行動態資源分配的算法原型，並繪製對應之網頁 Mockup 介面。",
             detailsTitle: "更多資訊",
             details: "專案以防災與緊急應變資源調度為核心，投件參賽 P-TECH Call for Code 競賽。"
-          }
-        },
-        {
-          id: "eco-game",
-          tags: ["game-dev"],
-          title: "Eco-Friendly Board Game 設計與團隊領導",
-          date: "Sep.2021 - Jun.2022",
-          links: [
-            { text: "Game Instruction", url: "https://hackmd.io/@Shomes/SJ1QirDKF" }
-          ],
-          bullets: [
-            "領導並規劃團隊的開發時程與分工。",
-            "獨立設計所有遊戲卡牌與地圖插畫的視覺風格。"
-          ],
-          modal: {
-            processTitle: "實作過程與細節",
-            process: "以碳足跡和資源回收為主題，擬定桌遊的遊玩規則與數值機制。使用向量圖形工具繪製地圖場景、功能卡牌插畫與排版設計。",
-            detailsTitle: "更多資訊",
-            details: "帶領來自不同背景的成員（包含企劃與印刷協力），最終成功產出可實際遊玩運作的實體桌遊樣品。"
           }
         },
         {
@@ -1000,6 +1000,16 @@ export const portfolioData = {
           ]
         },
         {
+          title: "CDL Test Automation Developer: 國際商業機器股份有限公司 (IBM)",
+          company: "IBM",
+          date: "July.2023 - Dec.2023",
+          bullets: [
+            "經歷 Cypress 自動化測試開發、JavaScript。",
+            "修復與撰寫測試檔案程式碼。",
+            "透過自動化測試找出網站與專案潛在問題。"
+          ]
+        },
+        {
           title: "暑期實習生: 友達股份有限公司",
           company: "友達光電",
           date: "July.2022 - Aug.2022",
@@ -1008,16 +1018,6 @@ export const portfolioData = {
             "維護與調整 AI 偵測系統。",
             "結合其他規則工具重新訓練模型以適應不同操作情境。",
             "結合其他 YOLOv5 偵測應用以適應廠區製造情境。"
-          ]
-        },
-        {
-          title: "CDL Test Automation Developer: 國際商業機器股份有限公司 (IBM)",
-          company: "IBM",
-          date: "July.2023 - Dec.2023",
-          bullets: [
-            "經歷 Cypress 自動化測試開發、JavaScript。",
-            "修復與撰寫測試檔案程式碼。",
-            "透過自動化測試找出網站與專案潛在問題。"
           ]
         },
         {
@@ -1065,17 +1065,6 @@ export const portfolioData = {
           ]
         },
         {
-          title: "競賽參與",
-          group: "comp-athletic",
-          company: "",
-          date: "",
-          bullets: [
-            "2024 大專校院資訊應用服務創新競賽：創業新秀選拔 (晉級複賽)",
-            "第 22 屆 瓩設計獎 (kW Design Award)",
-            "2021 GiCS 資安女婕思"
-          ]
-        },
-        {
           title: "體育賽事",
           group: "comp-athletic",
           company: "",
@@ -1084,6 +1073,17 @@ export const portfolioData = {
             "2026 全國大專校院運動會：跆拳道一般組品勢",
             "2025 全國大專校院運動會：跆拳道一般組對打",
             "2023 全國大專校院足球聯賽：男生組第二級"
+          ]
+        },
+        {
+          title: "競賽參與",
+          group: "comp-athletic",
+          company: "",
+          date: "",
+          bullets: [
+            "2024 大專校院資訊應用服務創新競賽：創業新秀選拔 (晉級複賽)",
+            "第 22 屆 瓩設計獎 (kW Design Award)",
+            "2021 GiCS 資安女婕思"
           ]
         },
         {
@@ -1389,6 +1389,28 @@ export const portfolioData = {
           }
         },
         {
+          id: "behind-brewing",
+          tags: ["hardware", "control-systems"],
+          title: "Behind Brewing：コーヒーメーカーにおけるサーミスタとヒーターの役割",
+          date: "Sep.2024 - Jan.2025",
+          links: [
+            { text: "📄 Poster", url: "https://drive.google.com/file/d/1SSEOqHq4tcBxyClBmXNReTBxNrtyTdih/view" },
+            { text: "📄 Report", url: "https://drive.google.com/file/d/1RqWXQ3pm93QrQahQ7eKvH8Fp-MuJWMHF/view" }
+          ],
+          bullets: [
+            "回路理論の授業で取り組んだ、現実世界における実用的な回路に関する研究および調査。",
+            "元の回路の研究と、SIMetrixソフトウェア上でのシミュレーションを実施。",
+            "パラメータを変更し、回路の特徴や違いを検証。",
+            "特定の用途（コーヒー抽出）に合わせた回路の最適化を提案。"
+          ],
+          modal: {
+            processTitle: "プロセスと詳細",
+            process: "市販のドリップ式コーヒーメーカーの電気回路構成を分解・分析。SPICEソフトウェア（SIMetrix）で熱フィードバックループのシミュレーションモデルを構築し、理想的な92〜96℃抽出温度維持のための抵抗定数を再計算。",
+            detailsTitle: "詳しい情報",
+            details: "最適化した回路設計により、最初の温度オーバーシュートを15％削減。より安定した品質でのコーヒー抽出性能を実現しました。"
+          }
+        },
+        {
           id: "linux-odyssey",
           tags: ["web-dev", "competition"],
           title: "Linux Odyssey: 対話型ターミナル学習用ウェブサイト",
@@ -1433,25 +1455,22 @@ export const portfolioData = {
           }
         },
         {
-          id: "behind-brewing",
-          tags: ["hardware", "control-systems"],
-          title: "Behind Brewing：コーヒーメーカーにおけるサーミスタとヒーターの役割",
-          date: "Sep.2024 - Jan.2025",
+          id: "eco-game",
+          tags: ["game-dev"],
+          title: "環境に優しいボードゲーム (Eco-Friendly Board Game)",
+          date: "Sep.2021 - Jun.2022",
           links: [
-            { text: "📄 Poster", url: "https://drive.google.com/file/d/1SSEOqHq4tcBxyClBmXNReTBxNrtyTdih/view" },
-            { text: "📄 Report", url: "https://drive.google.com/file/d/1RqWXQ3pm93QrQahQ7eKvH8Fp-MuJWMHF/view" }
+            { text: "Game Instruction", url: "https://hackmd.io/@Shomes/SJ1QirDKF" }
           ],
           bullets: [
-            "回路理論の授業で取り組んだ、現実世界における実用的な回路に関する研究および調査。",
-            "元の回路の研究と、SIMetrixソフトウェア上でのシミュレーションを実施。",
-            "パラメータを変更し、回路の特徴や違いを検証。",
-            "特定の用途（コーヒー抽出）に合わせた回路の最適化を提案。"
+            "プロジェクト全体を通じてチームを組織し、主導。",
+            "すべてのカードとマップの外観をデザイン。"
           ],
           modal: {
             processTitle: "プロセスと詳細",
-            process: "市販のドリップ式コーヒーメーカーの電気回路構成を分解・分析。SPICEソフトウェア（SIMetrix）で熱フィードバックループのシミュレーションモデルを構築し、理想的な92〜96℃抽出温度維持のための抵抗定数を再計算。",
+            process: "炭素足跡やリサイクルなどの環境問題をテーマに、ゲームルールやパラメータのバランス設計を実施。ベクターツールを用いてボードマップ、カード等のビジュアルグラフィックやパッケージレイアウトをデザイン。",
             detailsTitle: "詳しい情報",
-            details: "最適化した回路設計により、最初の温度オーバーシュートを15％削減。より安定した品質でのコーヒー抽出性能を実現しました。"
+            details: "企画・広報・印刷など多様な役割のメンバーを統括・指導し、最終的に実際に遊べる実物ボードゲームサンプルの作成に成功しました。"
           }
         },
         {
@@ -1491,25 +1510,6 @@ export const portfolioData = {
             process: "COVID-19の流行ピーク期に全メンバー完全遠端協調で医療用資源配分システムを設計。病院の在庫や空きベッド数に基づき自動配置を行うアルゴリズムを構築し、Web Mockupインターフェースを作成。",
             detailsTitle: "詳しい情報",
             details: "P-TECH Call for Codeコンテストに向けて開発した、災害対策や緊急資源配分をコアとするコンセプト提案です。"
-          }
-        },
-        {
-          id: "eco-game",
-          tags: ["game-dev"],
-          title: "環境に優しいボードゲーム (Eco-Friendly Board Game)",
-          date: "Sep.2021 - Jun.2022",
-          links: [
-            { text: "Game Instruction", url: "https://hackmd.io/@Shomes/SJ1QirDKF" }
-          ],
-          bullets: [
-            "プロジェクト全体を通じてチームを組織し、主導。",
-            "すべてのカードとマップの外観をデザイン。"
-          ],
-          modal: {
-            processTitle: "プロセスと詳細",
-            process: "炭素足跡やリサイクルなどの環境問題をテーマに、ゲームルールやパラメータのバランス設計を実施。ベクターツールを用いてボードマップ、カード等のビジュアルグラフィックやパッケージレイアウトをデザイン。",
-            detailsTitle: "詳しい情報",
-            details: "企画・広報・印刷など多様な役割のメンバーを統括・指導し、最終的に実際に遊べる実物ボードゲームサンプルの作成に成功しました。"
           }
         },
         {
@@ -1608,6 +1608,16 @@ export const portfolioData = {
           ]
         },
         {
+          title: "インターンシップ：International Business Machines (IBM) Corporation",
+          company: "IBM",
+          date: "July.2023 - Dec.2023",
+          bullets: [
+            "Cypressテスト自動化開発、JavaScriptを経験。",
+            "テストファイルの修正と新規作成。",
+            "自動化テストを通じてウェブサイトの問題を特定。"
+          ]
+        },
+        {
           title: "サマーインターンシップ：AUO Corporation（友達光電）",
           company: "友達光電",
           date: "July.2022 - Aug.2022",
@@ -1616,16 +1626,6 @@ export const portfolioData = {
             "AI検出システムの保守・運用。",
             "モデルの再学習のための追加の調整ツールを統合。",
             "異なる使用目的や製造状況に応じた追加のYOLOv5検出を統合。"
-          ]
-        },
-        {
-          title: "インターンシップ：International Business Machines (IBM) Corporation",
-          company: "IBM",
-          date: "July.2023 - Dec.2023",
-          bullets: [
-            "Cypressテスト自動化開発、JavaScriptを経験。",
-            "テストファイルの修正と新規作成。",
-            "自動化テストを通じてウェブサイトの問題を特定。"
           ]
         },
         {
@@ -1651,6 +1651,7 @@ export const portfolioData = {
         },
         {
           title: "技術コミュニティと講演",
+          fullWidth: true,
           company: "",
           date: "",
           bullets: [
@@ -1662,6 +1663,7 @@ export const portfolioData = {
         },
         {
           title: "エンジニアリング研修・展示会",
+          group: "training-forums",
           company: "",
           date: "",
           bullets: [
@@ -1671,17 +1673,8 @@ export const portfolioData = {
           ]
         },
         {
-          title: "コンテスト",
-          company: "",
-          date: "",
-          bullets: [
-            "2024 大学ITイノベーション＆起業家精神コンテスト:新起業トラック（セカンドラウンド進出）",
-            "第22回 kWデザイン賞",
-            "2021 GiCS（Girls in CyberSecurity）"
-          ]
-        },
-        {
           title: "スポーツ大会",
+          group: "comp-athletic",
           company: "",
           date: "",
           bullets: [
@@ -1691,7 +1684,19 @@ export const portfolioData = {
           ]
         },
         {
+          title: "コンテスト",
+          group: "comp-athletic",
+          company: "",
+          date: "",
+          bullets: [
+            "2024 大学ITイノベーション＆起業家精神コンテスト:新起業トラック（セカンドラウンド進出）",
+            "第22回 kWデザイン賞",
+            "2021 GiCS（Girls in CyberSecurity）"
+          ]
+        },
+        {
           title: "フォーラム",
+          group: "training-forums",
           company: "",
           date: "",
           bullets: [

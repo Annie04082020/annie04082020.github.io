@@ -375,6 +375,10 @@ export const portfolioData = {
       title: "Coding Portfolio",
       subtitle: "🌐 Websites & Tools",
       items: [
+        { title: "TaskDesk", url: "https://github.com/Annie04082020/TaskDesk", desc: " — A task management tool for organizing tasks and keeping work on track" },
+        { title: "Kairos", desc: " — A personal tool built to support everyday workflows" },
+        { title: "Bookmark Tidy", url: "https://chromewebstore.google.com/detail/bookmark-tidy-local-organ/lmmibibppdahicifopbjedlikhhhgkfn", desc: " — A Chrome extension for safely reviewing, organizing, and cleaning up bookmarks locally" },
+        { title: "NTU COOL Tool", desc: " — A helper tool for making everyday use of NTU COOL more convenient" },
         { title: "NTU Course Calendar", url: "https://github.com/Annie04082020/ntu-course-calendar", desc: " — Course schedule exporter (.ics) with iOS & Android home screen widgets" },
         { title: "UltimateBomb", url: "https://github.com/Annie04082020/UltimateBomb", desc: " — VHDL logic game combining bomb defusal and ultimate password" },
         { title: "Angry Birds Replica", url: "https://github.com/Annie04082020/Angry_Birds_Replica", desc: " — 1:1 Angry Birds clone in C++ (PTSD engine, SDL2, OOP capstone)" },
@@ -974,6 +978,10 @@ export const portfolioData = {
       title: "Coding 作品集",
       subtitle: "🌐 網站與工具",
       items: [
+        { title: "TaskDesk", url: "https://github.com/Annie04082020/TaskDesk", desc: " — 任務管理工具，協助整理待辦事項與追蹤工作進度" },
+        { title: "Kairos", desc: " — 協助處理日常流程的個人化工具" },
+        { title: "Bookmark Tidy", url: "https://chromewebstore.google.com/detail/bookmark-tidy-local-organ/lmmibibppdahicifopbjedlikhhhgkfn", desc: " — Chrome 擴充功能，可在本機安全地檢查、整理與清理書籤" },
+        { title: "NTU COOL Tool", desc: " — 提升 NTU COOL 日常使用便利性的輔助工具" },
         { title: "NTU Course Calendar", url: "https://github.com/Annie04082020/ntu-course-calendar", desc: " — 台大選課課表 Google 日曆 (.ics) 匯出書籤工具與 iOS/Android 桌面小工具 App" },
         { title: "UltimateBomb", url: "https://github.com/Annie04082020/UltimateBomb", desc: " — VHDL 實作的複合式拆彈與終極密碼遊戲" },
         { title: "Angry Birds Replica", url: "https://github.com/Annie04082020/Angry_Birds_Replica", desc: " — C++ 1:1 Angry Birds 復刻（PTSD 引擎、SDL2、OOP 課程成果）" },
@@ -1582,6 +1590,10 @@ export const portfolioData = {
       title: "コーディング作品集",
       subtitle: "🌐 ウェブサイト・ツール",
       items: [
+        { title: "TaskDesk", url: "https://github.com/Annie04082020/TaskDesk", desc: " — タスクの整理と進捗管理に役立つタスク管理ツール" },
+        { title: "Kairos", desc: " — 日々のワークフローを支援する個人向けツール" },
+        { title: "Bookmark Tidy", url: "https://chromewebstore.google.com/detail/bookmark-tidy-local-organ/lmmibibppdahicifopbjedlikhhhgkfn", desc: " — ブックマークをローカルで安全に確認・整理・クリーンアップできる Chrome 拡張機能" },
+        { title: "NTU COOL Tool", desc: " — NTU COOL をより便利に使うための補助ツール" },
         { title: "NTU Course Calendar", url: "https://github.com/Annie04082020/ntu-course-calendar", desc: " — 台湾大学の履修登録からGoogleカレンダーへの出力ツール＆iOS/Androidウィジェット" },
         { title: "UltimateBomb", url: "https://github.com/Annie04082020/UltimateBomb", desc: " — VHDLで実装された爆弾解除と究極のパスワードの複合ゲーム" },
         { title: "Angry Birds Replica", url: "https://github.com/Annie04082020/Angry_Birds_Replica", desc: " — C++ 1:1 Angry Birds 復刻（PTSD エンジン、SDL2、OOP クラス成果）" },

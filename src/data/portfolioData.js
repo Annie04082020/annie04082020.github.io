@@ -25,13 +25,13 @@ export const portfolioData = {
       title: "Recent Updates",
       items: [
         {
-          name: "NTU Course Calendar: Bookmarklet & Mobile Widgets",
-          desc: "Developing a utility to parse and export schedules directly from the university course selection system into Google Calendar (.ics), along with companion iOS & Android home screen widgets for instant schedule access.",
-          url: "https://github.com/Annie04082020/ntu-course-calendar",
+          name: "TaskDesk — Personal Task Workspace",
+          desc: "A low-pressure, focus-first task workspace that helps capture scattered thoughts, choose a clear next task, and make steady progress on what matters.",
+          url: "https://github.com/Annie04082020/TaskDesk",
           bullets: [
-            "Direct .ics calendar file generation from course registration pages",
-            "Home screen widgets for iOS (Scriptable / WidgetKit) & Android (Glance / Jetpack)",
-            "Lightweight browser bookmarklet for seamless schedule parsing and syncing"
+            "A deliberately limited Today and This Week workspace to keep task lists manageable",
+            "Focus recommendations that adapt to energy, flow, deadlines, and routines",
+            "Offline-first storage with optional GitHub Gist sync and Android support"
           ]
         }
       ]
@@ -377,7 +377,7 @@ export const portfolioData = {
       items: [
         { title: "TaskDesk", url: "https://github.com/Annie04082020/TaskDesk", desc: " — A task management tool for organizing tasks and keeping work on track" },
         { title: "Kairos", desc: " — A personal tool built to support everyday workflows" },
-        { title: "Bookmark Tidy", url: "https://chromewebstore.google.com/detail/bookmark-tidy-local-organ/lmmibibppdahicifopbjedlikhhhgkfn", desc: " — A Chrome extension for safely reviewing, organizing, and cleaning up bookmarks locally" },
+        { title: "Bookmark Tidy", desc: " — A local Chrome extension for safely reviewing, organizing, and cleaning up bookmarks" },
         { title: "NTU COOL Tool", desc: " — A helper tool for making everyday use of NTU COOL more convenient" },
         { title: "NTU Course Calendar", url: "https://github.com/Annie04082020/ntu-course-calendar", desc: " — Course schedule exporter (.ics) with iOS & Android home screen widgets" },
         { title: "UltimateBomb", url: "https://github.com/Annie04082020/UltimateBomb", desc: " — VHDL logic game combining bomb defusal and ultimate password" },
@@ -631,13 +631,13 @@ export const portfolioData = {
       title: "近況",
       items: [
         {
-          name: "NTU 課程日曆匯出工具與桌面小工具 (Bookmarklet & App)",
-          desc: "正在開發一套可以直接從選課網站快速匯出 Google 日曆 (.ics) 檔案的書籤工具，並開發支援 iOS 與 Android 的桌面小工具及配套 App，方便隨時在手機主畫面快速掌握課表。",
-          url: "https://github.com/Annie04082020/ntu-course-calendar",
+          name: "TaskDesk — 個人任務工作桌",
+          desc: "一套低壓力、專注優先的個人任務工作桌，協助快速收納零散想法、選定當下要做的任務，並穩定推進真正重要的事情。",
+          url: "https://github.com/Annie04082020/TaskDesk",
           bullets: [
-            "選課網站課表一鍵匯出 Google 日曆 (.ics) 格式",
-            "支援 iOS 與 Android 桌面即時課表小工具與配套應用程式",
-            "輕量級瀏覽器書籤工具 (Bookmarklet) 快速解析同步"
+            "限制今日與本週工作桌的任務數量，讓待辦清單保持精簡",
+            "依據精力、心流、截止日期與習慣提供任務建議",
+            "離線優先儲存，支援選擇性 GitHub Gist 同步與 Android 使用"
           ]
         }
       ]
@@ -980,7 +980,7 @@ export const portfolioData = {
       items: [
         { title: "TaskDesk", url: "https://github.com/Annie04082020/TaskDesk", desc: " — 任務管理工具，協助整理待辦事項與追蹤工作進度" },
         { title: "Kairos", desc: " — 協助處理日常流程的個人化工具" },
-        { title: "Bookmark Tidy", url: "https://chromewebstore.google.com/detail/bookmark-tidy-local-organ/lmmibibppdahicifopbjedlikhhhgkfn", desc: " — Chrome 擴充功能，可在本機安全地檢查、整理與清理書籤" },
+        { title: "Bookmark Tidy", desc: " — 在本機安全地檢查、整理與清理書籤的 Chrome 擴充功能" },
         { title: "NTU COOL Tool", desc: " — 提升 NTU COOL 日常使用便利性的輔助工具" },
         { title: "NTU Course Calendar", url: "https://github.com/Annie04082020/ntu-course-calendar", desc: " — 台大選課課表 Google 日曆 (.ics) 匯出書籤工具與 iOS/Android 桌面小工具 App" },
         { title: "UltimateBomb", url: "https://github.com/Annie04082020/UltimateBomb", desc: " — VHDL 實作的複合式拆彈與終極密碼遊戲" },
@@ -1240,13 +1240,13 @@ export const portfolioData = {
       title: "近況・現在の取り組み",
       items: [
         {
-          name: "大学履修カレンダー出力ツール＆ウィジェットアプリ（Bookmarklet & App）",
-          desc: "履修登録システムからGoogleカレンダー（.ics）へ直接スケジュールを一括エクスポートできるブックマークレット、および時間割をホーム画面で確認できるiOS/Androidウィジェット・コンパニオンアプリを開発中。",
-          url: "https://github.com/Annie04082020/ntu-course-calendar",
+          name: "TaskDesk — 個人タスクワークスペース",
+          desc: "気持ちに負担をかけず集中しやすい個人向けタスクワークスペースです。思いつきをすばやく記録し、次に取り組むタスクを決め、本当に大切なことを着実に進められます。",
+          url: "https://github.com/Annie04082020/TaskDesk",
           bullets: [
-            "履修登録ページからGoogleカレンダー（.ics）形式への直接エクスポート機能",
-            "iOSおよびAndroid対応のホーム画面時間割ウィジェット＆アプリ",
-            "ブラウザ用ブックマークレット（Bookmarklet）によるワンクリック連携"
+            "今日と今週のタスク数をあえて制限し、リストを管理しやすく維持",
+            "エネルギー、集中状態、期限、習慣に合わせたタスク提案",
+            "オフライン優先の保存方式を採用し、任意のGitHub Gist同期とAndroidに対応"
           ]
         }
       ]
@@ -1592,7 +1592,7 @@ export const portfolioData = {
       items: [
         { title: "TaskDesk", url: "https://github.com/Annie04082020/TaskDesk", desc: " — タスクの整理と進捗管理に役立つタスク管理ツール" },
         { title: "Kairos", desc: " — 日々のワークフローを支援する個人向けツール" },
-        { title: "Bookmark Tidy", url: "https://chromewebstore.google.com/detail/bookmark-tidy-local-organ/lmmibibppdahicifopbjedlikhhhgkfn", desc: " — ブックマークをローカルで安全に確認・整理・クリーンアップできる Chrome 拡張機能" },
+        { title: "Bookmark Tidy", desc: " — ブックマークをローカルで安全に確認・整理・クリーンアップする Chrome 拡張機能" },
         { title: "NTU COOL Tool", desc: " — NTU COOL をより便利に使うための補助ツール" },
         { title: "NTU Course Calendar", url: "https://github.com/Annie04082020/ntu-course-calendar", desc: " — 台湾大学の履修登録からGoogleカレンダーへの出力ツール＆iOS/Androidウィジェット" },
         { title: "UltimateBomb", url: "https://github.com/Annie04082020/UltimateBomb", desc: " — VHDLで実装された爆弾解除と究極のパスワードの複合ゲーム" },

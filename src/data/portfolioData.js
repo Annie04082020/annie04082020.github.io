@@ -486,6 +486,7 @@ export const portfolioData = {
           company: "",
           date: "",
           bullets: [
+            "2026 NTU Smart MHI Proposal Competition (First-Year Student, 3rd Place)",
             "2024 University IT Innovation & Entrepreneurship Competition: New Startup Track (Second Round)",
             "22nd kW Design Award",
             "2021 GiCS (Girls in CyberSecurity)"
@@ -595,6 +596,12 @@ export const portfolioData = {
     awards: {
       title: "Awards & Activities",
       list: [
+        {
+          title: "NTU Smart MHI 2026 Proposal Competition",
+          date: "Nov.17.2026",
+          detail: " - First-Year Student, Third Place",
+          link: "https://smartmhi.ntu.edu.tw/news/News/detail/news-results-of-the-2026-proposal-competition"
+        },
         { title: "Sch001 2023 Project Incubation Competition", date: "March.2.2024", detail: " - First Prize" },
         { title: "InnoServe Awards 28th", date: "Nov.7.2023", detail: " - Titansoft Agile Second place" },
         { title: "NanYing National Taekwondo Championship", date: "Apr.2.2022", detail: " - Group College and High School Girls First and Second Level, Third place" },
@@ -1089,6 +1096,7 @@ export const portfolioData = {
           company: "",
           date: "",
           bullets: [
+            "2026 臺大智醫碩士學程 Proposal Competition (一年級組 第三名)",
             "2024 大專校院資訊應用服務創新競賽：創業新秀選拔 (晉級複賽)",
             "第 22 屆 瓩設計獎 (kW Design Award)",
             "2021 GiCS 資安女婕思"
@@ -1198,6 +1206,12 @@ export const portfolioData = {
     awards: {
       title: "獎項與活動",
       list: [
+        {
+          title: "NTU Smart MHI 2026 Proposal Competition",
+          date: "Nov.17.2026",
+          detail: " - 一年級組 第三名",
+          link: "https://smartmhi.ntu.edu.tw/news/News/detail/news-results-of-the-2026-proposal-competition"
+        },
         { title: "Sch001 2023 Project Incubation Competition", date: "March.2.2024", detail: " - 首獎" },
         { title: "InnoServe Awards 28th", date: "Nov.7.2023", detail: " - Titansoft Agile Second place" },
         { title: "NanYing National Taekwondo Championship", date: "Apr.2.2022", detail: " - Group College and High School Girls First and Second Level, Third place" },
@@ -1701,6 +1715,7 @@ export const portfolioData = {
           company: "",
           date: "",
           bullets: [
+            "2026 台湾大学 Smart MHI プロポーザルコンペティション（1年生部門 第3位）",
             "2024 大学ITイノベーション＆起業家精神コンテスト:新起業トラック（セカンドラウンド進出）",
             "第22回 kWデザイン賞",
             "2021 GiCS（Girls in CyberSecurity）"
@@ -1810,6 +1825,12 @@ export const portfolioData = {
     awards: {
       title: "受賞歴と活動",
       list: [
+        {
+          title: "NTU Smart MHI 2026 Proposal Competition",
+          date: "Nov.17.2026",
+          detail: " - 1年生部門 第3位",
+          link: "https://smartmhi.ntu.edu.tw/news/News/detail/news-results-of-the-2026-proposal-competition"
+        },
         { title: "Sch001 2023 Project Incubation Competition", date: "March.2.2024", detail: " - 最優秀賞" },
         { title: "InnoServe Awards 28th", date: "Nov.7.2023", detail: " - Titansoft Agile 準優勝" },
         { title: "NanYing National Taekwondo Championship", date: "Apr.2.2022", detail: " - 大学・高校女子団体の部 第3位" },

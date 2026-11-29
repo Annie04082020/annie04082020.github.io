@@ -154,7 +154,17 @@
           <div v-for="(award, aIdx) in data.awards.list" :key="aIdx" class="resume-item award-item">
             <div class="item-header">
               <span class="item-title font-normal">
-                <strong>{{ award.title }}</strong>
+                <a 
+                  v-if="award.link || award.url" 
+                  :href="award.link || award.url" 
+                  target="_blank" 
+                  rel="noopener noreferrer"
+                  class="award-resume-link"
+                >
+                  <strong>{{ award.title }}</strong>
+                  <BaseIcon name="external-link" :size="12" class="no-print" style="margin-left: 4px; opacity: 0.7; vertical-align: middle;" />
+                </a>
+                <strong v-else>{{ award.title }}</strong>
                 <span v-if="award.detail" class="text-muted">{{ award.detail }}</span>
               </span>
               <span v-if="award.date" class="item-date">{{ award.date }}</span>
@@ -523,6 +533,16 @@ const handlePrint = () => {
 
 .award-item .item-title {
   font-size: 0.9rem;
+}
+
+.award-resume-link {
+  color: inherit;
+  text-decoration: none;
+}
+
+.award-resume-link:hover {
+  text-decoration: underline;
+  color: var(--accent-primary, #2563eb);
 }
 
 .text-muted {

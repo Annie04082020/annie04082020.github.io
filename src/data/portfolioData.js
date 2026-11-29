@@ -609,7 +609,8 @@ export const portfolioData = {
       ]
     },
     footer: {
-      text: "© 2025 Annie Huang | Built with GitHub Pages"
+      text: "© 2026 Annie Huang | Built with GitHub Pages",
+      visitsLabel: "Total Visits: "
     }
   },
   zh: {
@@ -1219,7 +1220,8 @@ export const portfolioData = {
       ]
     },
     footer: {
-      text: "© 2025 黃安華 | Built with GitHub Pages"
+      text: "© 2026 黃安華 | Built with GitHub Pages",
+      visitsLabel: "總訪問人次："
     }
   },
   jp: {
@@ -1838,7 +1840,8 @@ export const portfolioData = {
       ]
     },
     footer: {
-      text: "© 2025 黃　安華 | Built with GitHub Pages"
+      text: "© 2026 黃　安華 | Built with GitHub Pages",
+      visitsLabel: "総アクセス数："
     }
   }
 }

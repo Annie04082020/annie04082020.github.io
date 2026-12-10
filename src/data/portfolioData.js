@@ -19,7 +19,7 @@ export const portfolioData = {
         "Design | Music | Language Learning | Taekwondo"
       ],
       aboutTitle: "About Me",
-      aboutText: "I am a person with great curiosity. Since I have experienced and participated in different genres of activities, I learned new perspectives to observe the world and built up an interest to learn in an unfamiliar field. I'm also a creator, I love to build my own works. In order to express my thoughts and stories, I learned skills like languages, drawing, writing, and coding. With these skills, I'm able to step out of the comfort zone, participate in challenging activities to reach the goals and expand my scope of view."
+      aboutText: "I'm a maker at heart. To bring my ideas and stories to life, I picked up drawing, writing, languages, and eventually code. Every new skill opened up another way to create, and another way to see the world.\n\nI studied electrical engineering at Taipei Tech, where I fell for digital design with Verilog and FPGAs. Writing hardware demands a completely different way of thinking from writing software, and I want to keep working where the two meet. I've interned at AUO, IBM, and NSW in Fukuoka, and I'm now a master's student in NTU's Smart Medicine and Health Informatics program, venturing into a field that's new to me.\n\nOutside engineering, I trained in a music program, play piano and marimba, and speak Chinese, English, and Japanese. I want to keep collecting ways to express myself and solve problems, and to build things that are truly my own."
     },
     upcoming: {
       title: "Recent Updates",
@@ -633,7 +633,7 @@ export const portfolioData = {
         "視覺設計 | 音樂 | 語言學習 | 跆拳道"
       ],
       aboutTitle: "關於我",
-      aboutText: "我是一個充滿好奇心的創作者，喜歡嘗試不同領域的活動與專案。透過語言、繪畫、寫作、程式設計，我能將想法化為作品，勇於挑戰陌生領域並拓展視野。"
+      aboutText: "我是個喜歡動手創作的人。\n\n為了把腦中的想法和故事實現出來，我學了畫畫、寫作、語言，後來也學了寫程式。每多會一樣技能，就多一種創作的方式，也多一個看世界的角度。\n\n我在北科念電機和智慧自動化，在那裡喜歡上了用 Verilog 和 FPGA 做數位設計。寫硬體需要的思考方式跟寫軟體完全不同，而我想繼續待在兩者交會的地方。曾在 AUO、IBM 和 NSW 福岡實習，現在就讀台大智慧醫療與健康資訊碩士學程，走進一個對我來說全新的領域。\n\n工程之外，我念過音樂班，彈鋼琴和馬林巴，會說中文、英文和日文。我希望能持續累積更多表達自己、解決問題的方式，做出真正屬於自己的「作品」。"
     },
     upcoming: {
       title: "近況",
@@ -1250,7 +1250,7 @@ export const portfolioData = {
         "デザイン | 音楽 | 語学学習 | テコンドー"
       ],
       aboutTitle: "自己紹介",
-      aboutText: "私は強い好奇心を持つ人間です。様々な分野の活動を経験し、参加してきたことで、世界を観察する新しい視点を学び、未知の分野で学ぶことへの関心を築き上げました。また、私はクリエイターでもあり、自分の作品を作ることが大好きです。自分の考えや物語を表現するために、語学、イラスト、執筆、プログラミングなどのスキルを学びました。これらのスキルを活かして、快適な領域（コンフォートゾーン）から一歩踏み出し、目標を達成するために挑戦的な活動に参加し、視野を広げています。"
+      aboutText: "ものづくりが好きです。頭の中のアイデアや物語を形にするために、絵、文章、語学、そしてプログラミングを学んできました。できることが一つ増えるたびに、世界の見え方も少しずつ広がっていきました。\n\n国立台北科技大学で電気工学を学び、在学中に Verilog と FPGA によるデジタル設計に夢中になりました。ハードウェアを書くには、ソフトウェアとはまったく違う考え方が求められます。その境界にこそ面白さがあると感じ、これからも深く探っていきたいと考えています。AUO、IBM、日本システムウエア（NSW）福岡事業所でのインターンを経て、現在は国立台湾大学のスマート医療・健康情報修士課程で、新しい分野に挑戦しています。\n\n音楽クラスで学び、ピアノとマリンバを演奏します。中国語・英語・日本語を話します。自分を表現し、課題を解決する手段を一つずつ増やしながら、工学と芸術の両方で自分だけの作品を生み出していくこと。それが私の志です。"
     },
     upcoming: {
       title: "近況・現在の取り組み",

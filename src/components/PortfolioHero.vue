@@ -47,7 +47,7 @@
       <div class="hero-content">
         <div class="hero-section">
           <h2>{{ data.aboutTitle }}</h2>
-          <p>{{ data.aboutText }}</p>
+          <p v-for="(paragraph, index) in aboutParagraphs" :key="index">{{ paragraph }}</p>
         </div>
       </div>
     </div>
@@ -55,12 +55,19 @@
 </template>
 
 <script setup>
+import { computed } from 'vue'
 import BaseIcon from './BaseIcon.vue'
 
-defineProps({
+const props = defineProps({
   data: {
     type: Object,
     required: true
   }
+})
+
+const aboutParagraphs = computed(() => {
+  const text = props.data?.aboutText
+  if (!text) return []
+  return Array.isArray(text) ? text : text.split(/\n\s*\n/).filter(Boolean)
 })
 </script>

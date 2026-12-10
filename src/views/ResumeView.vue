@@ -63,7 +63,7 @@
       <!-- Summary -->
       <section class="resume-section">
         <h2 class="section-heading">{{ t.summary }}</h2>
-        <p class="summary-text">{{ data.hero.aboutText }}</p>
+        <p v-for="(para, pIdx) in summaryParagraphs" :key="pIdx" class="summary-text">{{ para }}</p>
       </section>
 
       <!-- Education -->
@@ -244,6 +244,12 @@ const i18n = {
 }
 
 const t = computed(() => i18n[currentLang.value] || i18n.en)
+
+const summaryParagraphs = computed(() => {
+  const text = data.value?.hero?.aboutText
+  if (!text) return []
+  return Array.isArray(text) ? text : text.split(/\n\s*\n/).filter(Boolean)
+})
 
 // Filter out 'other-projects' for clean resume presentation
 const featuredProjects = computed(() => {
@@ -447,6 +453,10 @@ const handlePrint = () => {
   line-height: 1.7;
   margin: 0;
   text-align: justify;
+}
+
+.summary-text + .summary-text {
+  margin-top: 0.55rem;
 }
 
 /* Item List */

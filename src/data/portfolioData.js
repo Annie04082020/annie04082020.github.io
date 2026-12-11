@@ -332,7 +332,7 @@ export const portfolioData = {
           category: "Languages",
           items: [
             { name: "Mandarin", detail: "Native", meta: "" },
-            { name: "English", detail: "TOEIC RL: 810, SW: 270 | IELTS O: 6.5 | GRE V: 145, Q: 158, AW: 3.5", meta: "" },
+            { name: "English", detail: "TOEIC RL: 810, SW: 270 | IELTS O: 6.5", meta: "" },
             { name: "Japanese", detail: "Passed JLPT N1", meta: "" }
           ]
         },
@@ -943,7 +943,7 @@ export const portfolioData = {
           category: "語言",
           items: [
             { name: "中文", detail: "母語", meta: "" },
-            { name: "英文", detail: "TOEIC RL: 810, SW: 270 | IELTS O: 6.5 | GRE V: 145, Q: 158, AW: 3.5", meta: "" },
+            { name: "英文", detail: "TOEIC RL: 810, SW: 270 | IELTS O: 6.5", meta: "" },
             { name: "日文", detail: "JLPT N1 合格", meta: "" }
           ]
         },
@@ -1563,7 +1563,7 @@ export const portfolioData = {
           category: "語学力",
           items: [
             { name: "中国語", detail: "ネイティブ", meta: "" },
-            { name: "英語", detail: "TOEIC RL: 810, SW: 270 | IELTS O: 6.5 | GRE V: 145, Q: 158, AW: 3.5", meta: "" },
+            { name: "英語", detail: "TOEIC RL: 810, SW: 270 | IELTS O: 6.5", meta: "" },
             { name: "日本語", detail: "JLPT N1 合格", meta: "" }
           ]
         },
